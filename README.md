@@ -55,3 +55,9 @@ The simulation waveform was analyzed using Synopsys Verdi.
 
 **Observed Simulation Result:**
 - Received Data: `A5`
+  
+## Simulation Waveform
+
+The following waveform shows the UART receiver simulation in Synopsys Verdi.
+
+![UART Receiver Waveform](uart.png)
